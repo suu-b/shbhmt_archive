@@ -1,5 +1,18 @@
 [
   {
+    "id": "nip-1798466036161",
+    "word": "Nip",
+    "senses": [
+      {
+        "figureOfSpeech": "verb",
+        "meaning": "To pinch or squeeze something sharply",
+        "usage": "...dreadful for me was the coming home in the raw twilight, with nipped fingers and toes...",
+        "source": "Jane Eyre",
+        "comments": "Here, the stinging cold has sort of pinched the fingers of the speaker"
+      }
+    ]
+  },
+  {
     "id": "verdure-1798448796182",
     "word": "Verdure",
     "figureOfSpeech": "noun",
