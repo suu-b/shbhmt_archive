@@ -1,5 +1,23 @@
 [
   {
+    "id": "reproach-1798467749505",
+    "word": "Reproach",
+    "senses": [
+      {
+        "figureOfSpeech": "verb",
+        "meaning": "To criticze someone",
+        "usage": "His mother reproached him for not eating all his dinner.",
+        "source": "Cambridge"
+      },
+      {
+        "figureOfSpeech": "noun",
+        "meaning": "Something that you say or do to criticize someone. The produced criticism or its intent.",
+        "usage": "This reproach of my dependence had become a vague sing-song in my ear..",
+        "source": "Jane Eyre"
+      }
+    ]
+  },
+  {
     "id": "ignominy-1798467611044",
     "word": "Ignominy",
     "senses": [
